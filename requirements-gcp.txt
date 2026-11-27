@@ -1,0 +1,6 @@
+# Optional integrations used by ingest (BigQuery / GCS) and the Airflow DAG
+pyarrow>=15
+gcsfs>=2024.3
+google-cloud-bigquery[pandas]>=3.20
+google-cloud-storage>=2.16
+db-dtypes>=1.2
